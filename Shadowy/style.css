@@ -1,0 +1,141 @@
+/* Xbox Controller Skin: SHADOWY
+   Size: 750 x 630
+   Every part is positioned with absolute page coordinates (left / top),
+   so you can nudge any piece by editing its numbers. */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  overflow: hidden;
+}
+
+.controller.xbox {
+  background: url("images/base.png");
+  width: 750px;
+  height: 630px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.xbox.disconnected {
+  background: url("images/disconnected.png");
+}
+
+.xbox.disconnected div {
+  display: none;
+}
+
+/* Groups are just wrappers at 0,0; the parts inside use page coordinates */
+.xbox .triggers, .xbox .bumpers, .xbox .arrows,
+.xbox .abxy, .xbox .sticks, .xbox .dpad {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Triggers (opacity is set live from the analog value) */
+.xbox .trigger {
+  position: absolute;
+  top: 0;
+  width: 88px;
+  height: 121px;
+  opacity: 0;
+}
+.xbox .trigger.left  { left: 152px; background: url("images/lt-pressed.png"); }
+.xbox .trigger.right { left: 510px; background: url("images/rt-pressed.png"); }
+
+/* Bumpers */
+.xbox .bumper {
+  position: absolute;
+  top: 129px;
+  width: 170px;
+  height: 61px;
+  opacity: 0;
+}
+.xbox .bumper.pressed { opacity: 1; }
+.xbox .bumper.left  { left: 107px; background: url("images/lb-pressed.png"); }
+.xbox .bumper.right { left: 473px; background: url("images/rb-pressed.png"); }
+
+/* Guide (Xbox) button: no image in the zip, so a soft glow is drawn */
+.xbox .meta {
+  position: absolute;
+  left: 339px;
+  top: 157px;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  opacity: 0;
+  background: rgba(255, 255, 255, 0.4);
+}
+.xbox .meta.pressed { opacity: 1; }
+
+/* View (back) / Menu (start) */
+.xbox .back, .xbox .start {
+  position: absolute;
+  top: 262px;
+  width: 33px;
+  height: 33px;
+  opacity: 0;
+}
+/* Centerd is 305, 413 */
+.xbox .back.pressed, .xbox .start.pressed { opacity: 1; }
+.xbox .back  { left: 305px; background: url("images/switcher-pressed.png"); }
+.xbox .start { left: 413px; background: url("images/menu-pressed.png"); }
+
+/* Face buttons: the normal sprite is always shown, the pressed one fades in on top */
+.xbox .button {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+}
+.xbox .button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+.xbox .button.pressed::before { opacity: 1; }
+
+.xbox .a { left: 543px; top: 306px; background: url("images/a.png"); }
+.xbox .b { left: 593px; top: 255px; background: url("images/b.png"); }
+.xbox .x { left: 492px; top: 255px; background: url("images/x.png"); }
+.xbox .y { left: 543px; top: 204px; background: url("images/y.png"); }
+.xbox .a::before { background: url("images/a-pressed.png"); }
+.xbox .b::before { background: url("images/b-pressed.png"); }
+.xbox .x::before { background: url("images/x-pressed.png"); }
+.xbox .y::before { background: url("images/y-pressed.png"); }
+
+/* Sticks */
+.xbox .stick {
+  position: absolute;
+  width: 83px;
+  height: 83px;
+  background: url("images/stick.png");
+  will-change: transform;
+}
+.xbox .stick::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("images/stick-pressed.png");
+  opacity: 0;
+}
+.xbox .stick.pressed::before { opacity: 1; }
+.xbox .stick.left  { left: 144px; top: 238px; }
+.xbox .stick.right { left: 431px; top: 352px; }
+
+/* D-pad (pressed arms fade in over the base) */
+.xbox .face {
+  position: absolute;
+  opacity: 0;
+}
+.xbox .face.pressed { opacity: 1; }
+.xbox .face.up, .xbox .face.down    { width: 34px; height: 56px; }
+.xbox .face.left, .xbox .face.right { width: 56px; height: 34px; }
+
+.xbox .face.up    { left: 260px; top: 345px; background: url("images/up-pressed.png"); }
+.xbox .face.down  { left: 260px; top: 400px; background: url("images/down-pressed.png"); }
+.xbox .face.left  { left: 222px; top: 383px; background: url("images/left-pressed.png"); }
+.xbox .face.right { left: 277px; top: 383px; background: url("images/right-pressed.png"); }
