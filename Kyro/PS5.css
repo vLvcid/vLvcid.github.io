@@ -1,7 +1,7 @@
 /*BEGIN PS5 Controller Styling*/
 
 .controller.ds4 {
-    background: url(Basemod.png);
+    background: url(Base.png);
 	height: 713px;
     width: 903px;
     position: absolute;
@@ -24,7 +24,7 @@
 .ds4 .trigger {
     width: 117px;
     height: 107;
-    background: url(Triggermod.png);
+    background: url(Trigger.png);
 	opacity: 0;
 }
 
@@ -40,7 +40,7 @@
 .ds4 .bumper {
     width: 119px;
     height: 41px;
-    background: url(Bumpermod.png);
+    background: url(Bumper.png);
 	opacity: 0;
 }
 
@@ -74,7 +74,7 @@
 }
 
 .ds4 .back, .ds4 .start {
-    background: url(Startmod.png);
+    background: url(Start.png);
 	width: 25px;
     height: 41px;
     opacity: 0;
@@ -105,7 +105,7 @@
     position: absolute;
     width: 58px;
     height: 58px;
-    background: url(Facemod.png);
+    background: url(Face.png);
 }
 
 .ds4 .button.pressed {
@@ -142,7 +142,7 @@
 
 .ds4 .stick {
     position: absolute;
-    background: url(Stickmod.png);
+    background: url(Stick.png);
 	height: 106px;
     width: 106px;
 }
@@ -168,7 +168,7 @@
 }
 
 .ds4 .face {
-    background: url(Dpadmod.png);
+    background: url(Dpad.png);
 	position: absolute;
 }
 
