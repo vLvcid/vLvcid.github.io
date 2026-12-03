@@ -65,6 +65,30 @@
     transform: rotateY(180deg);
 }
 
+.ds4 .touchpad {
+    width: 359px;
+    height: 194px;
+    position: absolute;
+    left: 273px;
+    top: 123px;
+}
+
+.ds4 .touchpad.pressed {
+    background: url(Touchpad.png);
+}
+
+.ds4 .meta {
+    width: 56px;
+    height: 44px;
+    position: absolute;
+    left: 423px;
+    bottom: 288px;
+}
+
+.ds4 .meta.pressed {
+    background: url(Meta.png);
+}
+
 .ds4 .arrows {
     position: absolute;
     width: 448px;
